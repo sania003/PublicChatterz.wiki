@@ -1,0 +1,1 @@
+Welcome to the PublicChatterz wiki! A public Chat website where you can call and message for free, online/offline. The website isnt fully made yet it's still in beta. And we are also gonna make an app that can be mostly offline because sites need internet but this wont! # we are gonna make it so you were comfotable ## follow in the early 2026 us on twitter, discord.
